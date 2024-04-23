@@ -11,7 +11,6 @@
 **Vérifier l'origine du repo**
 
 `git remote -v`
-``
 
 **Ajouter d'un dépôt upstream**
 
