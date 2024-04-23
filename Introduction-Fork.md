@@ -30,7 +30,7 @@
 
 **Création d'un nouveau commit** 
 
-`git commit -m "feat: add help page`
+`git commit -m "feat: add help page"`
 
 **Poussée des commits vers le dépôt distant**
 
