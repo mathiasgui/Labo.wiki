@@ -12,7 +12,7 @@
 
 `git remote -v`
 
-**Ajouter d'un dépôt upstream**
+**Ajout d'un dépôt upstream**
 
 `git remote add upstream https://github.com/CPNV-ES-MON1/Labo.git`
 
